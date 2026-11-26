@@ -1,0 +1,5 @@
+com\aas\AlgorithmSelectionEngineTest.class
+com\aas\MetaFeatureAnalyzerTest.class
+com\aas\DatasetParserAndGeneratorTest.class
+com\aas\SupabaseIntegrationTest.class
+com\aas\SortingAlgorithmsTest.class
